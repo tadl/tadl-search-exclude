@@ -1,0 +1,5 @@
+{
+  "kind": "plugin",
+  "slug": "wp-search-exclude",
+  "package_paths": ["wp-search-exclude.php", "assets/", "includes/", "readme.txt"]
+}

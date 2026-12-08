@@ -6,7 +6,7 @@ Hide individual posts, pages, and custom content from WordPress site search.
 
 Install and activate TADL Site Versions first. TADL Search Exclude requires WordPress 6.5 or later. [TADL Site Versions](https://wordpress.tools.tadl.org/plugins/tadl-site-versions)
 
-Download the published ZIP from this catalog page. In WordPress, choose **Plugins → Add New Plugin → Upload Plugin**, select the ZIP, and choose **Install Now**. Select **Activate Plugin**.
+Download the ZIP from the [TADL Search Exclude catalog page](https://wordpress.tools.tadl.org/plugins/tadl-search-exclude). In WordPress, choose **Plugins → Add New Plugin → Upload Plugin**, select the ZIP, and choose **Install Now**. Select **Activate Plugin**.
 
 ## Hide a post or page from site search
 

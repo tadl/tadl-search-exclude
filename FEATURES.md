@@ -1,10 +1,13 @@
-# TADL Search Exclude features
+Keep content available by direct link while removing it from built-in WordPress search.
 
-Hide individual posts, pages, and custom content from WordPress site search.
+## Decide what readers find
 
-- Adds one checkbox to the block or classic editor for posts, pages, media attachments, and custom content.
-- Shows exclusion status in content lists, with Quick Edit and bulk hide and show actions.
-- Lists excluded items by title under Settings → Search visibility, with filters and individual or bulk restore.
-- Hides checked items from built-in website search while keeping direct links and other listings available.
-- Imports per-item selections from QuadLayers Search Exclude on first activation.
-- Checks for TADL releases through WordPress’s updates screen and supports per-plugin automatic updates.
+Use one checkbox in the block or classic editor to hide a post, page, media attachment, or supported custom content item from search results. Its direct link follows the item’s existing publication and visibility settings.
+
+## Update more than one item at a time
+
+See the current search visibility in content lists. Use Quick Edit to change an item in place, or apply a bulk action to hide or restore several items at once.
+
+## Review the exclusions you have
+
+Find excluded items by title or content type on a single settings page and restore any that belong in search again. Existing per-item exclusions can be imported from QuadLayers Search Exclude.

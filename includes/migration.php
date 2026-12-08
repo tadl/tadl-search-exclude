@@ -6,6 +6,9 @@ defined( 'ABSPATH' ) || exit;
 
 const MIGRATION_OPTION = 'wp_search_exclude_migrated';
 
+// Existing installations may receive an update without running the activation hook.
+add_action( 'init', __NAMESPACE__ . '\\migrate_legacy_exclusions', 0 );
+
 function activate( bool $network_wide ): void {
 	if ( ! $network_wide || ! is_multisite() ) {
 		migrate_legacy_exclusions();
@@ -61,5 +64,5 @@ function migrate_legacy_exclusions(): void {
 		}
 	}
 
-	add_option( MIGRATION_OPTION, '1', '', false );
+	add_option( MIGRATION_OPTION, '1', '', true );
 }

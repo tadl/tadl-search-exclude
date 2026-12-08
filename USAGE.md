@@ -10,19 +10,22 @@ Download the published ZIP from this catalog page. In WordPress, choose **Plugin
 
 ## Hide a post or page from site search
 
-1. Open the post, page, or searchable custom content item in the editor.
+1. Open the post, page, media attachment, or custom content item in its editor.
 2. Open **Search visibility** in the post or page settings sidebar and check **Exclude from site search**. In the classic editor, use the **Search visibility** box.
 3. Save, update, or publish the item. To show it in search again, clear the checkbox and save.
 
 This setting affects the site's built-in WordPress search. The item's direct link still works according to its publication and visibility settings.
 
+## Manage exclusions
+
+- In the Posts, Pages, or custom content list, use **Quick Edit → Exclude from site search** to change one item. Use **Hide from search** or **Show in search** under **Bulk actions** for multiple items. In Media, switch to list view for the bulk actions.
+- Open **Settings → Search visibility** to see excluded items by title. Filter by title or content type, open an item to edit it, or choose **Restore to search**. To restore several items, check their rows and choose **Restore selected**.
+
 ## Replace QuadLayers Search Exclude
 
 1. Install and activate **WP Search Exclude** while the previous plugin's data is still present. The new plugin copies existing per-item exclusions the first time it activates.
-2. Deactivate **Search Exclude** by QuadLayers. Search for a previously excluded item using your site’s search box and confirm it is still hidden.
+2. Deactivate **Search Exclude** by QuadLayers. Open **Settings → Search visibility** to confirm your exclusions, then check a previously excluded item using your site’s search box.
 3. Delete the old plugin when you are ready. Its additional catalog in **Plugins → Add New Plugin** goes away when you deactivate it.
-
-The import covers individual content items. Review any rules you used to hide entire content types, authors, categories, or terms before switching.
 
 ## Updates
 

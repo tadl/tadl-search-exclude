@@ -2,7 +2,7 @@
 Requires at least: 6.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,11 @@ Hide individual posts, pages, and custom content from WordPress site search.
 For setup and instructions, visit https://wordpress.tools.tadl.org/plugins/wp-search-exclude.
 
 == Changelog ==
+
+= 0.2.0 =
+* Manage excluded content by title under Settings → Search visibility.
+* Add exclusion status, Quick Edit, and bulk hide and show actions to content lists.
+* Support legacy exclusion hooks and run any pending per-item import after an update.
 
 = 0.1.0 =
 * Add per-item search visibility to the block and classic editors.

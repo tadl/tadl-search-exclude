@@ -1,6 +1,6 @@
 # TADL Search Exclude
 
-Hide individual posts, pages, and custom content from WordPress site search with an editor checkbox. See the [usage guide](https://github.com/tadl/tadl-search-exclude/blob/main/USAGE.md) for installation, editing, and switching from QuadLayers Search Exclude.
+Hide individual posts, pages, and custom content from WordPress site search with an editor checkbox. See the [usage guide](https://github.com/tadl/tadl-search-exclude/blob/main/USAGE.md) for installation and editing.
 
 ## Development
 

@@ -10,4 +10,4 @@ See the current search visibility in content lists. Use Quick Edit to change an 
 
 ## Review the exclusions you have
 
-Find excluded items by title or content type on a single settings page and restore any that belong in search again. Existing per-item exclusions can be imported from QuadLayers Search Exclude.
+Find excluded items by title or content type on a single settings page and restore any that belong in search again.

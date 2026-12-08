@@ -23,9 +23,7 @@ This setting affects the site's built-in WordPress search. The item's direct lin
 
 ## Replace QuadLayers Search Exclude
 
-1. Install and activate **TADL Search Exclude** while the previous plugin's data is still present. The new plugin copies existing per-item exclusions the first time it activates.
-2. Deactivate **Search Exclude** by QuadLayers. Open **Settings → Search visibility** to confirm your exclusions, then check a previously excluded item using your site’s search box.
-3. Delete the old plugin when you are ready. Its additional catalog in **Plugins → Add New Plugin** goes away when you deactivate it.
+Activate **TADL Search Exclude** while the QuadLayers plugin’s data is still available so it can copy existing exclusions. Deactivate the QuadLayers plugin, then confirm the copied items under **Settings → Search visibility**.
 
 ## Updates
 

@@ -1,10 +1,10 @@
-# WP Search Exclude user guide
+# TADL Search Exclude user guide
 
 Hide individual posts, pages, and custom content from WordPress site search.
 
 ## Install
 
-Install and activate WP Site Versions first. WP Search Exclude requires WordPress 6.5 or later. [WP Site Versions](https://wordpress.tools.tadl.org/plugins/wp-site-versions)
+Install and activate TADL Site Versions first. TADL Search Exclude requires WordPress 6.5 or later. [TADL Site Versions](https://wordpress.tools.tadl.org/plugins/tadl-site-versions)
 
 Download the published ZIP from this catalog page. In WordPress, choose **Plugins → Add New Plugin → Upload Plugin**, select the ZIP, and choose **Install Now**. Select **Activate Plugin**.
 
@@ -23,10 +23,10 @@ This setting affects the site's built-in WordPress search. The item's direct lin
 
 ## Replace QuadLayers Search Exclude
 
-1. Install and activate **WP Search Exclude** while the previous plugin's data is still present. The new plugin copies existing per-item exclusions the first time it activates.
+1. Install and activate **TADL Search Exclude** while the previous plugin's data is still present. The new plugin copies existing per-item exclusions the first time it activates.
 2. Deactivate **Search Exclude** by QuadLayers. Open **Settings → Search visibility** to confirm your exclusions, then check a previously excluded item using your site’s search box.
 3. Delete the old plugin when you are ready. Its additional catalog in **Plugins → Add New Plugin** goes away when you deactivate it.
 
 ## Updates
 
-Open **Dashboard → Updates** and choose **Check again**. Select WP Search Exclude when a newer release appears and choose **Update Plugins**. To receive automatic updates, use **Enable auto-updates** beside WP Search Exclude under **Plugins → Installed Plugins**.
+Open **Dashboard → Updates** and choose **Check again**. Select TADL Search Exclude when a newer release appears and choose **Update Plugins**. To receive automatic updates, use **Enable auto-updates** beside TADL Search Exclude under **Plugins → Installed Plugins**.

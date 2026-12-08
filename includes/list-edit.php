@@ -47,7 +47,7 @@ function enqueue_quick_edit_script(): void {
 	if ( $screen && 'edit' === $screen->base && isset( get_item_search_types()[ $screen->post_type ] ) ) {
 		wp_enqueue_script(
 			'wp-search-exclude-quick-edit',
-			plugins_url( 'assets/quick-edit.js', dirname( __DIR__ ) . '/wp-search-exclude.php' ),
+			plugins_url( 'assets/quick-edit.js', dirname( __DIR__ ) . '/tadl-search-exclude.php' ),
 			array( 'inline-edit-post' ),
 			VERSION,
 			true

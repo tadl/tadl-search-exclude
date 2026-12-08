@@ -1,8 +1,8 @@
-=== WP Search Exclude ===
+=== TADL Search Exclude ===
 Requires at least: 6.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -10,9 +10,12 @@ Hide individual posts, pages, and custom content from WordPress site search.
 
 == Description ==
 
-For setup and instructions, visit https://wordpress.tools.tadl.org/plugins/wp-search-exclude.
+For setup and instructions, visit https://wordpress.tools.tadl.org/plugins/tadl-search-exclude.
 
 == Changelog ==
+
+= 0.2.1 =
+* Rename the plugin to TADL Search Exclude and package it as `tadl-search-exclude`.
 
 = 0.2.0 =
 * Manage excluded content by title under Settings → Search visibility.

@@ -1,10 +1,10 @@
-# WP Search Exclude
+# TADL Search Exclude
 
-Hide individual posts, pages, and custom content from WordPress site search with an editor checkbox. See the [usage guide](https://github.com/tadl/wp-search-exclude/blob/main/USAGE.md) for installation, editing, and switching from QuadLayers Search Exclude.
+Hide individual posts, pages, and custom content from WordPress site search with an editor checkbox. See the [usage guide](https://github.com/tadl/tadl-search-exclude/blob/main/USAGE.md) for installation, editing, and switching from QuadLayers Search Exclude.
 
 ## Development
 
-Edit the plugin in this repository. Keep the filenames in `tadl-wordpress.json` in sync with the runtime files. The catalog uses the file list to build an installable ZIP with the directory name `wp-search-exclude/`.
+Edit the plugin in this repository. Keep the filenames in `tadl-wordpress.json` in sync with the runtime files. The catalog uses the file list to build an installable ZIP with the directory name `tadl-search-exclude/`.
 
 Lint the PHP files with `php -l` and the scripts in `assets/` with `node --check`. Install the catalog ZIP in a local WordPress site and verify the editor, Quick Edit, bulk actions, excluded-items list, and public search. Use synthetic legacy selections to test first activation and upgrades. Follow the [TADL WordPress development guide](https://github.com/tadl/TADLWordpress/blob/main/AGENTS.md) for packaging and local testing.
 

@@ -1,4 +1,4 @@
-# WP Search Exclude features
+# TADL Search Exclude features
 
 Hide individual posts, pages, and custom content from WordPress site search.
 

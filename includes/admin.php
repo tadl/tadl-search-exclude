@@ -4,12 +4,34 @@ namespace TADL\SearchExclude;
 
 defined( 'ABSPATH' ) || exit;
 
-const SETTINGS_PAGE = 'wp-search-exclude';
+const SETTINGS_PAGE = 'tadl-search-exclude';
 const SETTINGS_PAGE_SIZE = 20;
 const RESTORE_ACTION = 'wp_search_exclude_restore';
 
+add_action( 'admin_menu', __NAMESPACE__ . '\\redirect_legacy_visibility_settings' );
 add_action( 'admin_menu', __NAMESPACE__ . '\\add_search_visibility_settings' );
 add_action( 'admin_post_' . RESTORE_ACTION, __NAMESPACE__ . '\\restore_excluded_content' );
+
+function redirect_legacy_visibility_settings(): void {
+	global $pagenow;
+
+	if ( 'options-general.php' !== $pagenow || 'wp-search-exclude' !== ( $_GET['page'] ?? '' )
+		|| ! in_array( $_SERVER['REQUEST_METHOD'] ?? '', array( 'GET', 'HEAD' ), true ) ) {
+		return;
+	}
+
+	authorize_visibility_settings();
+	$args = array();
+	foreach ( array( 'content_type', 'content_search', 'paged', 'visibility_notice' ) as $key ) {
+		$value = visibility_text( $_GET, $key );
+		if ( '' !== $value ) {
+			$args[ $key ] = $value;
+		}
+	}
+
+	wp_safe_redirect( visibility_settings_url( $args ), 302 );
+	exit;
+}
 
 function add_search_visibility_settings(): void {
 	if ( ! can_manage_visibility() ) {

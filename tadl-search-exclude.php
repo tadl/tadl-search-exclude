@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       TADL Search Exclude
  * Description:       Hide individual posts, pages, and custom content from WordPress site search.
- * Version:           0.2.2
+ * Version:           0.2.3
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  tadl-site-versions
@@ -19,7 +19,7 @@ defined( 'ABSPATH' ) || exit;
 
 ( require __DIR__ . '/includes/tadl-plugin-updates.php' )( __FILE__ );
 
-const VERSION = '0.2.2';
+const VERSION = '0.2.3';
 const META_KEY = '_wp_search_exclude';
 
 require_once __DIR__ . '/includes/migration.php';

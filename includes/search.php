@@ -43,17 +43,40 @@ function exclude_from_unfiltered_search( \WP_Query $query ): void {
 		return;
 	}
 
-	global $wpdb;
 	// get_posts() suppresses SQL filters. Keep that setting and pass the exclusions to core.
-	$ids = $wpdb->get_col( $wpdb->prepare( "SELECT DISTINCT post_id FROM {$wpdb->postmeta} WHERE meta_key = %s AND meta_value = '1'", META_KEY ) );
-	if ( ! $ids ) {
-		return;
+	$included = $query->get( 'post__in' );
+	$excluded = wp_parse_id_list( $query->get( 'post__not_in', array() ) );
+	if ( $included ) {
+		$candidates = array_values( array_diff( wp_parse_id_list( $included ), $excluded ) );
+		if ( $candidates ) {
+			$candidates = array_values( array_diff( $candidates, excluded_ids( $candidates ) ) );
+		}
+		// WordPress treats an empty include list as no restriction.
+		$query->set( 'post__in', $candidates ?: array( 0 ) );
+	} else {
+		$ids = excluded_ids();
+		if ( $ids ) {
+			$query->set( 'post__not_in', wp_parse_id_list( array_merge( $excluded, $ids ) ) );
+		}
+	}
+}
+
+function excluded_ids( array $candidates = array() ): array {
+	global $wpdb;
+	static $snapshot = null;
+	static $ids = array();
+
+	$sql = "SELECT DISTINCT post_id FROM {$wpdb->postmeta} WHERE meta_key = %s AND meta_value = '1'";
+	if ( $candidates ) {
+		$placeholders = implode( ',', array_fill( 0, count( $candidates ), '%d' ) );
+		return $wpdb->get_col( $wpdb->prepare( $sql . " AND post_id IN ($placeholders)", META_KEY, ...$candidates ) );
 	}
 
-	$included = $query->get( 'post__in' );
-	if ( $included ) {
-		$query->set( 'post__in', array_values( array_diff( wp_parse_id_list( $included ), $ids ) ) ?: array( 0 ) );
-	} else {
-		$query->set( 'post__not_in', wp_parse_id_list( array_merge( wp_parse_id_list( $query->get( 'post__not_in', array() ) ), $ids ) ) );
+	// A metadata edit already advances the posts generation in invalidate_search_cache().
+	$current = array( $wpdb->postmeta, wp_cache_get_last_changed( 'posts' ) );
+	if ( $snapshot !== $current ) {
+		$ids = $wpdb->get_col( $wpdb->prepare( $sql, META_KEY ) );
+		$snapshot = $wpdb->last_error ? null : $current;
 	}
+	return $ids;
 }

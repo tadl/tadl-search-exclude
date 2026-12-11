@@ -2,7 +2,7 @@
 Requires at least: 6.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 0.2.2
+Stable tag: 0.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,9 @@ Hide individual posts, pages, and custom content from WordPress site search.
 For setup and instructions, visit https://wordpress.tools.tadl.org/plugins/tadl-search-exclude.
 
 == Changelog ==
+
+= 0.2.3 =
+* Limit searches with an include list to those IDs and reuse fallback exclusions until content changes within a request.
 
 = 0.2.2 =
 * Use the tadl-search-exclude settings URL in WordPress and redirect old bookmarks with their filters.

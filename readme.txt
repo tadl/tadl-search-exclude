@@ -16,6 +16,7 @@ For setup and instructions, visit https://wordpress.tools.tadl.org/plugins/tadl-
 
 = 0.2.3 =
 * Limit searches with an include list to those IDs and reuse fallback exclusions until content changes within a request.
+* Share catalog update checks and verify downloaded ZIPs against the published SHA-256 checksum.
 
 = 0.2.2 =
 * Use the tadl-search-exclude settings URL in WordPress and redirect old bookmarks with their filters.
